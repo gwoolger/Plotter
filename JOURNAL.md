@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 27.71h | 7 |
+| Week 5 | Tier 3 | 27.41h | 7 |
 
 ## Contents
 
@@ -57,7 +57,7 @@ I really hope I'll actually be able to make this and finish it, as it might be a
 
 ### 2026-11-04: # Stupid amount more of BOM work
 
-**1.3h**
+**1h** _(1.3h logged, adjusted by a reviewer)_
 
 # Stupid amount more of BOM work
 
@@ -153,7 +153,7 @@ Just some random ones on Aliexpress which were the cheapest I could find. Was ch
 
 As I'm basically at $90, and havent even factored in the price of the 3D prints, power supply, m5 screws for attachments.
 
-My plan is to drop down to two steppers, with a cantilevered design, as those seem popular.
+My plan is to drop down to two steppers, with a cantilevered design, as those seem popular. 
 
 Was originally less inclined to go this way, as I wanted mine to be more original, but it seems that it is the most popular way for a reason. And it should be rigid enough anyway.
 
@@ -456,6 +456,7 @@ Also only just found out that you can have markdown tables like shrink, using li
 
 ```
 its just the standard html things <> with details and summary. I put them here before, but half life or somethign just seems to overwrite them
+
 
 test
 Write whatever you want to shrink here
