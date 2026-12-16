@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/jc0ywep59sqc85l6xs3m5hxa)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> Draw some lines ideally- Basically a gantry to hold a pen and draw things. Build as a challenge to make the best plotter within budget
+> Draw some lines ideally- Basically a gantry to hold a pen and draw things. Build as a challenge to make the best plotter within budget. Uses a standard Cartesian format and has a drawing area greater than A4 (basically an A4 square)
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
@@ -529,3 +529,7 @@ I say that, and the render just finished whilst I was writing this. Just the las
 ![image](https://halflife.hackclub-assets.com/sessions/QXCoV5Opaf2tVWRHLncynf97ZTE9HKDO/7ccdc1a868e9e80b7b09a47a5a654f6b6521f0b219b1cbc450028260a1c7fc99.png)
 
 I guess will have to show the video in the repo somewhere.
+
+## misc
+
+also had a look at printing legion etc, but looking at it, it would be more expensive to thave the 3d printed parts printed there and then shipped, just due to jlc coupons etc.
