@@ -502,6 +502,8 @@ And interestingly from that seller who had the I think the second most sales on 
 
 ## The "making it look good"
 
+Spent most of the time here, but when writing it out it doesnt really seem like much.
+
 So the review said to "Also, please add an animation / CAD that shows how it will actually move !" which im fine with. But meant I had to bust out blender. An old favourite, but I havent used it since v4.0 lol
 
 So I updated it. (not included that updating time, and I think I'm on like v5.1 now or something.) - this becomes slightly relevant later.
