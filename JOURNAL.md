@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 31.41h | 8 |
+| Week 5 | Tier 3 | 31.71h | 8 |
 
 ## Contents
 
@@ -480,7 +480,7 @@ Finished the CAD, BOM and thus the project
 
 ### 2026-12-16: # Just some more polishing basically
 
-**4h**
+**4.3h**
 
 # Just some more polishing basically
 
@@ -524,6 +524,6 @@ Is also my second time rendering it now, as it first finished whilst I was writi
 
 I say that, and the render just finished whilst I was writing this. Just the last/first frame (it could loop). this is of the second time rendering the 200 frame animation.
 
-`saving journal for now, add later`
+![image](https://halflife.hackclub-assets.com/sessions/QXCoV5Opaf2tVWRHLncynf97ZTE9HKDO/7ccdc1a868e9e80b7b09a47a5a654f6b6521f0b219b1cbc450028260a1c7fc99.png)
 
 I guess will have to show the video in the repo somewhere.
